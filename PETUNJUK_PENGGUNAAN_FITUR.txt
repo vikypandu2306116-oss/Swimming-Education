@@ -1,0 +1,11 @@
+PANDUAN PENGGUNAAN SWIMMING EDUCATION
+
+1. Buka index.html melalui browser dan pilih akun Teacher atau Students.
+2. Jika belum mempunyai akun, lakukan pendaftaran lalu login.
+3. Setelah login, buka menu tiga garis (☰) dan pilih 'Panduan Website' untuk membaca panduan lengkap bagi peran masing-masing.
+4. Setiap fitur memiliki tombol 'Petunjuk Penggunaan — [Nama Fitur]' di bagian atas halaman. Tekan untuk membuka petunjuk, tekan lagi untuk menutup. Membuka petunjuk tidak memuat ulang video/animasi.
+5. Panduan Students: Beranda, Materi, Video, Animasi, Kuis, Evaluasi, Edit Profil.
+6. Panduan Teacher: Beranda, Bank Soal, Kelola Video, Kelola Animasi, Aktivitas Siswa, Nilai Kuis, Daftar Siswa, Edit Profil.
+7. Halaman pemilihan akun, login, dan pendaftaran juga memiliki petunjuk masing-masing.
+
+CATATAN: Website masih prototipe dengan data yang disimpan pada perangkat/browser yang sama. Sinkronisasi antara perangkat guru dan siswa memerlukan database dan penyimpanan online. Jika autoplay audio dibatasi browser, musik baru akan berbunyi setelah interaksi pengguna.

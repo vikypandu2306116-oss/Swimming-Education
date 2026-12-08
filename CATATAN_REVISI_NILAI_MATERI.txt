@@ -1,0 +1,1 @@
+Revisi: tombol Tandai Sudah Dibaca pada empat materi menampilkan status Sudah Dibaca dan disimpan per siswa. Dashboard Teacher menampilkan nilai terbaru terpisah untuk empat gaya, filter berdasarkan kelas akun siswa dan CSV nilai per kelas. Data masih lokal pada browser yang sama.\n

@@ -1,0 +1,1 @@
+Perbaikan video: pemutar siswa dan pratinjau guru berukuran rasio 9:16 (potret). Video tidak dipotong karena object-fit: contain. Fitur unggah guru, tanda sudah ditonton, video tersimpan browser, dan background tidak diubah.

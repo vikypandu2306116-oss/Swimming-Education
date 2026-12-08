@@ -1,0 +1,7 @@
+REVISI 3 NOVEMBER 2026
+1. Menu Materi hanya memuat Gaya Dada, Gaya Bebas, Gaya Punggung, Gaya Kupu-Kupu.
+2. Kuis mempunyai halaman persiapan dan tombol Mulai Kuis.
+3. Timer 20 menit dimulai hanya ketika siswa menekan Mulai Kuis.
+4. Data pengerjaan disimpan per siswa dan gaya pada localStorage browser sehingga waktu tidak reset saat refresh atau berpindah menu; kembali ke halaman Kuis untuk melanjutkan.
+5. Saat waktu habis dan siswa berada di halaman kuis, sistem mengumpulkan jawaban otomatis.
+Catatan: prototipe lokal, belum sinkron antardevice dan waktu berbasis jam perangkat.

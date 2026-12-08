@@ -1,0 +1,1 @@
+Kelola Animasi guru kini mendukung banyak file GIF/WebP/APNG per tahap. Pilih beberapa file sekaligus atau tambahkan lagi, dan kelola keterangan tiap file. Siswa dapat memilih file animasi pada suatu tahap lalu Play/Pause. Data lokal browser; belum sinkron lintas perangkat.

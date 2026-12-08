@@ -1,0 +1,5 @@
+SWIMMING EDUCATION - REVISI DASHBOARD GURU
+
+Buka index.html pada browser. Login sebagai Teacher, buka menu Bank Soal, pilih gaya renang, lalu tambah atau edit pertanyaan. Jawaban benar dan pembahasan wajib diisi. Siswa dapat membaca evaluasi semua jawaban setelah mengumpulkan kuis dan melalui riwayat hasil di menu Evaluasi.
+
+PENTING: Ini prototipe berbasis localStorage. Perubahan bank soal dan hasil hanya tersedia pada browser/perangkat yang sama. Untuk guru dan siswa menggunakan perangkat berbeda dibutuhkan autentikasi aman, backend dan database bersama. Jangan gunakan untuk data siswa asli sebelum itu tersedia.

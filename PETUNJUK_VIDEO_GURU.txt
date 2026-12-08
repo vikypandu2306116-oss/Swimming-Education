@@ -1,0 +1,6 @@
+REVISI VIDEO PEMBELAJARAN
+
+1. Masuk sebagai Teacher -> Kelola Video. Pilih gaya renang dan unggah MP4/WebM/OGG (bisa banyak file). Guru dapat mengedit Information, melihat pratinjau, atau menghapus video.
+2. Masuk sebagai Students -> Video. Pilih gaya dan video yang tersedia, lalu tonton dengan kontrol video. Siswa tidak mempunyai tombol unggah atau hapus.
+3. Klik Tandai Video Sudah Ditonton: status berubah, video tidak dihapus dan pemutar tidak dimuat ulang.
+4. PERHATIAN: ini prototipe offline. File disimpan di IndexedDB pada browser/perangkat yang digunakan. Video guru tidak otomatis muncul di perangkat siswa lain. Untuk penggunaan sungguhan lintas perangkat diperlukan server/storage online serta login terverifikasi.

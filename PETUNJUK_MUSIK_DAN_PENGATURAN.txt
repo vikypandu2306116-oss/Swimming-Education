@@ -1,0 +1,7 @@
+SWIMMING EDUCATION – PEACEFUL ECHOES
+
+1. Buka index.html. Halaman awal tersedia sebelum login, sedangkan dashboard memerlukan akun Teacher atau Students.
+2. Musik Peaceful Echoes akan dicoba diputar dari halaman awal. Browser mungkin memblokir autoplay dengan suara sampai ada interaksi pertama. Klik tombol Login atau Play untuk mengaktifkan musik jika perlu.
+3. Sesudah login, buka Edit Profil → Pengaturan untuk mengubah nama, kelas (siswa), mengaktifkan/menonaktifkan musik, Silent, Volume, atau Tema Terang/Gelap.
+4. Background asli (18.jpg, 19.jpg, 20.jpg) dipertahankan. Fitur lain tetap menggunakan localStorage/IndexedDB, sehingga sinkronisasi lintas perangkat belum ada.
+5. Pastikan Anda memiliki izin penggunaan musik saat website dipublikasikan.

@@ -1,0 +1,7 @@
+REVISI MUSIK LATAR AQUATIC
+- Menu Materi siswa kini mempunyai panel Musik Aquatic di kanan bawah.
+- Musik adalah komposisi instrumental orisinal dan tersimpan di assets/aquatic-original.mp3 (offline).
+- Tekan Play untuk mulai mendengarkan; tidak memutar otomatis.
+- Tekan Pause untuk jeda, dan gunakan slider Volume untuk menyesuaikan.
+- Musik akan berhenti ketika siswa pindah ke menu lain, logout, atau membuka Kuis.
+- Semua background, bank soal, nilai kelas, dan menu lain tetap seperti versi sebelumnya.
